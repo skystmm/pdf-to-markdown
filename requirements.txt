@@ -1,0 +1,5 @@
+pymupdf
+pymupdf4llm
+pytesseract
+pdf2image
+Pillow
